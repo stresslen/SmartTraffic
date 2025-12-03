@@ -1,0 +1,8 @@
+# Replace these paths with your actual dataset location
+# Example: ../data/your_dataset/train/images
+train: ../data/license_plates/train/images
+val: ../data/license_plates/valid/images
+test: ../data/license_plates/test/images
+
+nc: 1
+names: ['biensoxehoi']

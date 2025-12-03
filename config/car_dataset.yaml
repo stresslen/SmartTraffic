@@ -1,0 +1,8 @@
+# Replace these paths with your actual dataset location
+# Example: ../data/your_dataset/train/images
+train: ../data/cars/train/images
+val: ../data/cars/valid/images
+test: ../data/cars/test/images
+
+nc: 12
+names: ['big bus', 'big truck', 'bus-l-', 'bus-s-', 'car', 'mid truck', 'small bus', 'small truck', 'truck-l-', 'truck-m-', 'truck-s-', 'truck-xl-']
